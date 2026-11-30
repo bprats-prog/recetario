@@ -5732,7 +5732,6 @@
   function updateStats() {
     const visible = recipes.filter(r => !hiddenIds.has(r.id));
     document.getElementById('statTotal').textContent = visible.length;
-    document.getElementById('statCats').textContent = new Set(visible.map(r=>r.category)).size;
   }
 
   fetch('recipes.json')
